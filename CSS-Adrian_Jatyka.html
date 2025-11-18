@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Adrian Jątyka">
+    <title>Jednostki CSS</title>
+  </head>
+  <body>
+    <h1>JEDNOSTKI CSS - Adrian Jątyka</h1>
+
+    <h2>EM</h2>
+    <p>Jednostka em jest zależna od wielkości czcionki elementu, do którego jest przypisana. 1em to bieżąca wielkość czcionki elementu, więc 2em oznacza dwukrotność tej wielkości. Może się to zmieniać w zależności od zagnieżdżenia elementów, ponieważ każda kolejna warstwa dziedziczy wielkość czcionki od poprzedniej.<br><h3>Przykład</h3> Jeśli domyślna czcionka wynosi 16px, to 2em oznacza 32px.</p>
+
+    <h2>EX</h2>
+    <p>Jednostka ex jest stosunkowo rzadko używana. Jest to miara odnosząca się do wysokości litery "x" w danej czcionce (tzw. x-height). Ta wysokość nie jest stała i zależy od czcionki, ale jest to średnia wysokość małych liter (np. "x", "a", "e").<br><h3>Przykład</h3> 1ex będzie odpowiadać wysokości litery "x" w danej czcionce.</p>
+
+    <h2>CH</h2>
+    <p>Jednostka ch jest zależna od szerokości cyfry "0" (zero) w danej czcionce. Jest to stosunkowo rzadko używana jednostka, ale może być przydatna, gdy chcemy ustawić szerokość elementu lub odległość w oparciu o rozmiar cyfr.<br><h3>Przykład</h3> 1ch to szerokość cyfry "0" w czcionce.</p>
+
+    <h2>REM</h2>
+    <p>Jednostka rem (root em) jest podobna do em, ale różni się tym, że jest zawsze odniesiona do rozmiaru czcionki elementu głównego (root element), zwykle html. Oznacza to, że 1rem zawsze będzie równe rozmiarowi czcionki zdefiniowanej w elemencie <code>&lt;html&gt;</code>, niezależnie od zagnieżdżenia.<br><h3>Przykład</h3> Jeśli font-size w <code>&lt;html&gt;</code> wynosi 16px, to 2rem oznacza 32px.</p>
+
+    <h2>VW</h2>
+    <p>Jednostka vw jest zależna od szerokości widocznej części okna przeglądarki (viewport). 1vw to 1% szerokości okna przeglądarki. Jest to szczególnie przydatne w tworzeniu responsywnych układów, które dostosowują się do szerokości ekranu.<br><h3>Przykład</h3> Jeśli szerokość okna wynosi 1000px, to 10vw będzie równe 100px.</p>
+
+    <h2>VH</h2>
+    <p>Jednostka vh jest zależna od wysokości widocznej części okna przeglądarki (viewport). 1vh to 1% wysokości okna przeglądarki. Podobnie jak w przypadku vw, jest to przydatne do tworzenia responsywnych układów w pionie.<br><h3>Przykład</h3> Jeśli wysokość okna wynosi 800px, to 10vh będzie równe 80px.</p>
+
+    <h2>VMIN</h2>
+    <p>Jednostka vmin jest zależna od mniejszego wymiaru widoku (viewport), czyli mniejszej z wartości szerokości lub wysokości. 1vmin to 1% z mniejszego wymiaru okna przeglądarki. Jest to przydatne, gdy chcemy, by elementy skalowały się proporcjonalnie do najmniejszego wymiaru ekranu.<br><h3>Przykład</h3> Jeśli szerokość okna wynosi 1000px, a wysokość 800px, to 1vmin będzie równe 8px.</p>
+
+    <h2>VMAX</h2>
+    <p>Jednostka vmax jest odwrotnością vmin. Jest zależna od większego wymiaru widoku, czyli z większej wartości szerokości lub wysokości okna przeglądarki. 1vmax to 1% większego wymiaru okna.<br><h3>Przykład</h3> Jeśli szerokość okna wynosi 1000px, a wysokość 800px, to 1vmax będzie równe 10px.</p>
+
+    <h2>% (procenty)</h2>
+    <p>Jednostka procentowa % jest zależna od rozmiaru elementu nadrzędnego (rodzica). Na przykład, jeśli szerokość elementu rodzica wynosi 500px, to 50% szerokości elementu dziecka oznacza 250px. Procenty są powszechnie używane do ustawiania szerokości, wysokości, marginesów, paddingów itp.<br><h3>Przykład</h3> Jeśli szerokość rodzica wynosi 1000px, to 50% będzie równe 500px.</p>
+
+  </body>
+</html>
